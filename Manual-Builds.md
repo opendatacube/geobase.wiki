@@ -1,0 +1,1 @@
+## Triggering as manual image build
